@@ -1,0 +1,11 @@
+.banner {
+    text-align: center;
+    width: 300px;
+    border: 2px solid #1eff29;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+.banner h1 {
+    font-size: 25px;
+}

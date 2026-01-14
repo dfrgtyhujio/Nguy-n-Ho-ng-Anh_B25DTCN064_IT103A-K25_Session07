@@ -1,0 +1,12 @@
+.banner {
+    text-align: center;
+    width: 100%;
+    height: 150px;
+    border: 1px solid ;
+}
+
+.banner h1 {
+    background-color: #1eff29;
+    padding: 30px;
+    margin: 1px;
+}
